@@ -4,6 +4,8 @@ A look at every cyberattack first reported by credible news sources between **De
 
 **[View the interactive page](https://raidmasterx2024.github.io/December-Cyber-attacks-/)** · **[Download the data (CSV)](cyberattacks-dec1-13-2022-2026.csv)**
 
+**[Next: monthly study, Dec 2025 – Nov 2026](monthly-2025-12-to-2026-11/)** · attacks up about 85% while news coverage rose about 21%
+
 ![Personal data theft is the fastest-growing cyberattack goal](chart.png)
 
 ## Key finding
